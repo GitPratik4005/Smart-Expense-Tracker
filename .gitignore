@@ -25,6 +25,9 @@ Thumbs.db
 # Streamlit
 .streamlit/
 
+# Claude Code
+.claude/
+
 # Distribution
 *.egg-info/
 dist/
