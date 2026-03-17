@@ -79,7 +79,7 @@ Smart Expense Tracker/
 ## Prerequisites
 
 - **Python 3.11+**
-- **Ollama** installed and the `phi3` model pulled
+- **Ollama**  with `phi3` model 
 
 ```bash
 # Install Ollama from https://ollama.com
